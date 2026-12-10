@@ -19,12 +19,12 @@
     "rsi_zone": "overbought"
   },
   "BRPT.JK": {
-    "rsi_zone": "oversold",
+    "rsi_zone": "neutral",
     "divergence_hidden_bullish": "2026-08-24 11:00:00+07:00",
     "divergence_regular_bullish": "2026-11-10 09:00:00+07:00"
   },
   "TPIA.JK": {
-    "rsi_zone": "oversold",
+    "rsi_zone": "neutral",
     "divergence_regular_bullish": "2026-11-02 09:00:00+07:00",
     "divergence_hidden_bullish": "2026-12-04 10:00:00+07:00"
   },
@@ -90,7 +90,7 @@
     "divergence_regular_bullish": "2026-10-21 10:00:00+07:00"
   },
   "AALI.JK": {
-    "rsi_zone": "oversold",
+    "rsi_zone": "neutral",
     "divergence_hidden_bullish": "2026-10-28 09:00:00+07:00"
   },
   "LSIP.JK": {
@@ -109,7 +109,7 @@
     "divergence_regular_bullish": "2026-09-28 09:00:00+07:00"
   },
   "UNVR.JK": {
-    "rsi_zone": "oversold"
+    "rsi_zone": "neutral"
   },
   "ICBP.JK": {
     "rsi_zone": "neutral",
@@ -167,7 +167,7 @@
     "divergence_regular_bullish": "2026-09-14 14:00:00+07:00"
   },
   "MDIA.JK": {
-    "rsi_zone": "oversold",
+    "rsi_zone": "neutral",
     "divergence_regular_bullish": "2026-11-10 10:00:00+07:00"
   },
   "VKTR.JK": {
@@ -185,21 +185,21 @@
     "divergence_hidden_bullish": "2026-11-09 13:00:00+07:00"
   },
   "CUAN.JK": {
-    "rsi_zone": "oversold",
+    "rsi_zone": "neutral",
     "divergence_hidden_bullish": "2026-09-11 09:00:00+07:00",
     "divergence_regular_bullish": "2026-10-13 09:00:00+07:00"
   },
   "PTRO.JK": {
-    "rsi_zone": "oversold",
+    "rsi_zone": "neutral",
     "divergence_hidden_bullish": "2026-09-07 09:00:00+07:00",
     "divergence_regular_bullish": "2026-11-05 09:00:00+07:00"
   },
   "CDIA.JK": {
-    "rsi_zone": "oversold",
+    "rsi_zone": "neutral",
     "divergence_regular_bullish": "2026-11-05 09:00:00+07:00"
   },
   "GZCO.JK": {
-    "rsi_zone": "oversold",
+    "rsi_zone": "neutral",
     "divergence_hidden_bullish": "2026-10-21 10:00:00+07:00"
   },
   "INDF.JK": {
@@ -252,7 +252,7 @@
     "divergence_regular_bullish": "2026-11-09 09:00:00+07:00"
   },
   "MPMX.JK": {
-    "rsi_zone": "oversold"
+    "rsi_zone": "neutral"
   },
   "MUTU.JK": {
     "rsi_zone": "neutral",
@@ -311,12 +311,12 @@
     "divergence_regular_bullish": "2026-10-13 09:00:00+07:00"
   },
   "EMTK.JK": {
-    "rsi_zone": "oversold",
+    "rsi_zone": "neutral",
     "divergence_regular_bullish": "2026-11-10 13:00:00+07:00",
     "divergence_hidden_bullish": "2026-10-26 10:00:00+07:00"
   },
   "WIFI.JK": {
-    "rsi_zone": "oversold",
+    "rsi_zone": "neutral",
     "divergence_regular_bullish": "2026-11-11 10:00:00+07:00"
   },
   "BUKA.JK": {
@@ -336,11 +336,11 @@
     "divergence_regular_bullish": "2026-10-22 09:00:00+07:00"
   },
   "BBYB.JK": {
-    "rsi_zone": "oversold",
+    "rsi_zone": "neutral",
     "divergence_regular_bullish": "2026-10-22 09:00:00+07:00"
   },
   "ADMR.JK": {
-    "rsi_zone": "oversold",
+    "rsi_zone": "neutral",
     "divergence_regular_bullish": "2026-10-20 09:00:00+07:00",
     "divergence_hidden_bullish": "2026-12-03 11:00:00+07:00"
   },
