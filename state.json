@@ -96,7 +96,7 @@
   "LSIP.JK": {
     "rsi_zone": "neutral",
     "divergence_hidden_bullish": "2026-11-11 09:00:00+07:00",
-    "divergence_regular_bullish": "2026-10-13 09:00:00+07:00"
+    "divergence_regular_bullish": "2026-12-18 10:00:00+07:00"
   },
   "PGAS.JK": {
     "rsi_zone": "neutral",
@@ -109,7 +109,7 @@
     "divergence_regular_bullish": "2026-12-15 10:00:00+07:00"
   },
   "UNVR.JK": {
-    "rsi_zone": "neutral"
+    "rsi_zone": "oversold"
   },
   "ICBP.JK": {
     "rsi_zone": "neutral",
@@ -176,7 +176,7 @@
     "divergence_hidden_bullish": "2026-09-28 09:00:00+07:00"
   },
   "JGLE.JK": {
-    "rsi_zone": "neutral",
+    "rsi_zone": "oversold",
     "divergence_regular_bullish": "2026-10-20 09:00:00+07:00"
   },
   "BREN.JK": {
@@ -226,7 +226,7 @@
     "divergence_regular_bullish": "2026-10-01 15:00:00+07:00"
   },
   "BINA.JK": {
-    "rsi_zone": "neutral",
+    "rsi_zone": "overbought",
     "divergence_hidden_bullish": "2026-12-01 10:00:00+07:00",
     "divergence_regular_bullish": "2026-11-19 11:00:00+07:00"
   },
@@ -239,7 +239,7 @@
     "divergence_regular_bullish": "2026-12-15 10:00:00+07:00"
   },
   "SRTG.JK": {
-    "rsi_zone": "neutral",
+    "rsi_zone": "overbought",
     "divergence_regular_bullish": "2026-10-13 09:00:00+07:00",
     "divergence_hidden_bullish": "2026-10-26 10:00:00+07:00"
   },
@@ -261,14 +261,14 @@
   },
   "PALM.JK": {
     "rsi_zone": "neutral",
-    "divergence_regular_bullish": "2026-11-13 09:00:00+07:00"
+    "divergence_regular_bullish": "2026-12-18 10:00:00+07:00"
   },
   "BSDE.JK": {
     "rsi_zone": "neutral",
     "divergence_regular_bullish": "2026-12-14 10:00:00+07:00"
   },
   "DSSA.JK": {
-    "rsi_zone": "neutral",
+    "rsi_zone": "oversold",
     "divergence_regular_bullish": "2026-11-26 10:00:00+07:00",
     "divergence_hidden_bullish": "2026-09-29 09:00:00+07:00"
   },
@@ -283,7 +283,7 @@
     "divergence_hidden_bullish": "2026-10-22 14:00:00+07:00"
   },
   "TKIM.JK": {
-    "rsi_zone": "neutral",
+    "rsi_zone": "oversold",
     "divergence_regular_bullish": "2026-10-22 09:00:00+07:00"
   },
   "BSIM.JK": {
@@ -347,7 +347,7 @@
     "divergence_hidden_bullish": "2026-12-03 11:00:00+07:00"
   },
   "PGEO.JK": {
-    "rsi_zone": "neutral",
+    "rsi_zone": "oversold",
     "divergence_hidden_bullish": "2026-10-23 09:00:00+07:00",
     "divergence_regular_bullish": "2026-10-20 09:00:00+07:00"
   },
