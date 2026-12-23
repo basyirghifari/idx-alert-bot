@@ -240,7 +240,7 @@
     "divergence_regular_bullish": "2026-12-15 10:00:00+07:00"
   },
   "SRTG.JK": {
-    "rsi_zone": "overbought",
+    "rsi_zone": "neutral",
     "divergence_regular_bullish": "2026-10-13 09:00:00+07:00",
     "divergence_hidden_bullish": "2026-10-26 10:00:00+07:00"
   },
@@ -257,7 +257,7 @@
   },
   "MUTU.JK": {
     "rsi_zone": "neutral",
-    "divergence_regular_bullish": "2026-10-22 09:00:00+07:00",
+    "divergence_regular_bullish": "2026-12-23 09:00:00+07:00",
     "divergence_hidden_bullish": "2026-11-06 09:00:00+07:00"
   },
   "PALM.JK": {
@@ -323,7 +323,8 @@
   },
   "BUKA.JK": {
     "rsi_zone": "neutral",
-    "divergence_hidden_bullish": "2026-09-29 09:00:00+07:00"
+    "divergence_hidden_bullish": "2026-09-29 09:00:00+07:00",
+    "divergence_regular_bullish": "2026-12-23 09:00:00+07:00"
   },
   "PANI.JK": {
     "rsi_zone": "neutral",
